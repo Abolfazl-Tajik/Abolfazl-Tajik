@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="246" viewBox="0 0 1040 246">
+<title>Abolfazl Tajik — Tehran Metro route from Saadi to Ferdowsi</title>
+<defs><style>@keyframes type{0%,6%{width:0}40%,100%{width:265px}}#reveal{animation:type 7s steps(20,end) infinite}@media(prefers-reduced-motion:reduce){#reveal{animation:none}}</style><clipPath id="typing"><rect id="reveal" x="58" y="-19" width="265" height="32"/></clipPath>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#33455a"/></pattern>
+<linearGradient id="navy"><stop stop-color="#0e1929"/><stop offset="1" stop-color="#12283b"/></linearGradient>
+</defs>
+<rect width="1040" height="246" rx="18" fill="url(#navy)"/>
+<rect x="535" width="505" height="246" rx="18" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<g transform="translate(46 51)">
+<path d="M0 0h41" stroke="#57dfc2" stroke-width="4"/><circle cx="41" r="5" fill="#57dfc2"/>
+<text clip-path="url(#typing)" x="58" y="5" font-family="Consolas,monospace" font-size="15" letter-spacing="2.5" fill="#70e6cb">ALGORITHMS + BACKEND</text>
+<text y="81" font-size="66" letter-spacing="-2.4" font-weight="700" fill="#f3f8ff">Abolfazl Tajik</text>
+<text y="125" font-size="22" fill="#c6d6e5">Computer Engineering Student</text>
+<text y="157" font-size="19" fill="#a2b9cd">Amirkabir University of Technology</text>
+</g>
+<g fill="none" stroke-width="9" stroke-linecap="round">
+<path stroke="#37536c" d="M567 244V171Q567 154 584 154H800M800 154H943Q960 154 960 171V246M800 154V-5"/>
+<path stroke="#ff817c" d="M660 245V215L721 154H800"/>
+<path stroke="#57dfc2" d="M800 154L897 57H1040"/>
+</g>
+<g fill="#102135" stroke-width="5">
+<circle cx="660" cy="215" r="9" stroke="#ff817c"/>
+<circle cx="897" cy="57" r="9" stroke="#57dfc2"/>
+<circle cx="800" cy="154" r="14" stroke="#f6fbff"/>
+<circle cx="800" cy="154" r="5" fill="#f6fbff"/>
+</g>
+<g fill="#edf6ff" font-size="19" font-weight="600">
+<text x="685" y="222">Saadi</text><text x="779" text-anchor="end" y="131">Darvazeh Dowlat</text><text x="920" y="94">Ferdowsi</text>
+</g></g></svg>
+
+
