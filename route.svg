@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="246" viewBox="0 0 1040 246">
-<title>Abolfazl Tajik — Tehran Metro route from Saadi to Ferdowsi</title>
+<title>Abolfazl Tajik — Algorithms and Backend Development</title>
 <defs><style>@keyframes type{0%,6%{width:0}40%,100%{width:265px}}#reveal{animation:type 7s steps(20,end) infinite}@media(prefers-reduced-motion:reduce){#reveal{animation:none}}</style><clipPath id="typing"><rect id="reveal" x="58" y="-19" width="265" height="32"/></clipPath>
 <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#33455a"/></pattern>
 <linearGradient id="navy"><stop stop-color="#0e1929"/><stop offset="1" stop-color="#12283b"/></linearGradient>
@@ -25,8 +25,6 @@
 <circle cx="800" cy="154" r="14" stroke="#f6fbff"/>
 <circle cx="800" cy="154" r="5" fill="#f6fbff"/>
 </g>
-<g fill="#edf6ff" font-size="19" font-weight="600">
-<text x="685" y="222">Saadi</text><text x="779" text-anchor="end" y="131">Darvazeh Dowlat</text><text x="920" y="94">Ferdowsi</text>
+<g fill="#102135" stroke="#37536c" stroke-width="5">
+<circle cx="567" cy="204" r="8"/><circle cx="800" cy="57" r="8"/><circle cx="960" cy="199" r="8"/>
 </g></g></svg>
-
-
