@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1040 246">
+<title>Abolfazl Tajik — Algorithms and Backend Development</title>
+<defs><style>@keyframes type{0%,6%{width:0}40%,100%{width:265px}}#reveal{animation:type 7s steps(20,end) infinite}@media(prefers-reduced-motion:reduce){#reveal{animation:none}}</style><clipPath id="typing"><rect id="reveal" x="58" y="-19" width="265" height="32"/></clipPath>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#33455a"/></pattern>
+<linearGradient id="navy"><stop stop-color="#0e1929"/><stop offset="1" stop-color="#12283b"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="black"/><stop offset=".25" stop-color="white"/></linearGradient><mask id="area"><rect x="490" width="550" height="246" rx="18" fill="url(#fade)"/></mask></defs>
+<rect width="1040" height="246" rx="18" fill="url(#navy)"/>
+<rect x="535" width="505" height="246" rx="18" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<g transform="translate(46 51)">
+<path d="M0 0h41" stroke="#57dfc2" stroke-width="4"/><circle cx="41" r="5" fill="#57dfc2"/>
+<text clip-path="url(#typing)" x="58" y="5" font-family="Consolas,monospace" font-size="15" letter-spacing="2.5" fill="#70e6cb">ALGORITHMS + BACKEND</text>
+<text y="81" font-size="66" letter-spacing="-2.4" font-weight="700" fill="#f3f8ff">Abolfazl Tajik</text>
+<text y="125" font-size="22" fill="#c6d6e5">Computer Engineering Student</text>
+<text y="157" font-size="19" fill="#a2b9cd">Amirkabir University of Technology</text>
+</g>
+
+<defs>
+<linearGradient id="jade" x2="0.9" y2="1"><stop stop-color="#b4fff3"/><stop offset=".52" stop-color="#54eacb"/><stop offset="1" stop-color="#14adac"/></linearGradient>
+<linearGradient id="ice" x2=".3" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#9bbbd8"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#13c5bf" stop-opacity=".16"/><stop offset="1" stop-color="#13c5bf" stop-opacity="0"/></radialGradient>
+<style>
+@keyframes travel{0%{stroke-dashoffset:1.13}70%,100%{stroke-dashoffset:-.14}}
+.pulse{stroke-dasharray:.11 1.2;animation:travel 5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.pulse{display:none}}
+</style></defs>
+<g mask="url(#area)">
+<ellipse cx="784" cy="127" rx="245" ry="155" fill="url(#halo)"/>
+<path d="M505 82H596L638 124H669" stroke="#397387" stroke-width="1.6" fill="none"/><circle cx="669" cy="124" r="3.6" stroke="#397387" stroke-width="1.7" fill="#11253a"/><path class="pulse" style="animation-delay:-0.0s" d="M505 82H596L638 124H669" pathLength="1" fill="none" stroke="#61f7da" stroke-width="2.6" stroke-linecap="round"/><path d="M530 62H605L647 104H680" stroke="#305167" stroke-width="1.6" fill="none"/><circle cx="680" cy="104" r="3.6" stroke="#305167" stroke-width="1.7" fill="#11253a"/><path d="M579 0V15L610 46H654L689 81" stroke="#305167" stroke-width="1.6" fill="none"/><circle cx="689" cy="81" r="3.6" stroke="#305167" stroke-width="1.7" fill="#11253a"/><path d="M500 193H580L614 159H646" stroke="#397387" stroke-width="1.6" fill="none"/><circle cx="646" cy="159" r="3.6" stroke="#397387" stroke-width="1.7" fill="#11253a"/><path d="M537 211H596L628 179" stroke="#305167" stroke-width="1.6" fill="none"/><circle cx="628" cy="179" r="3.6" stroke="#305167" stroke-width="1.7" fill="#11253a"/><path d="M652 246V229L677 204H735L755 184" stroke="#397387" stroke-width="1.6" fill="none"/><circle cx="755" cy="184" r="3.6" stroke="#397387" stroke-width="1.7" fill="#11253a"/><path class="pulse" style="animation-delay:-2.6500000000000004s" d="M652 246V229L677 204H735L755 184" pathLength="1" fill="none" stroke="#61f7da" stroke-width="2.6" stroke-linecap="round"/><path d="M1040 114H968L926 156H871" stroke="#305167" stroke-width="1.6" fill="none"/><circle cx="871" cy="156" r="3.6" stroke="#305167" stroke-width="1.7" fill="#11253a"/><path d="M1040 96H961L919 138H877" stroke="#397387" stroke-width="1.6" fill="none"/><circle cx="877" cy="138" r="3.6" stroke="#397387" stroke-width="1.7" fill="#11253a"/><path class="pulse" style="animation-delay:-3.71s" d="M1040 96H961L919 138H877" pathLength="1" fill="none" stroke="#61f7da" stroke-width="2.6" stroke-linecap="round"/><path d="M1040 188H958L936 166H915" stroke="#305167" stroke-width="1.6" fill="none"/><circle cx="915" cy="166" r="3.6" stroke="#305167" stroke-width="1.7" fill="#11253a"/><path d="M939 246V220L901 182H863" stroke="#305167" stroke-width="1.6" fill="none"/><circle cx="863" cy="182" r="3.6" stroke="#305167" stroke-width="1.7" fill="#11253a"/><path d="M1001 0V31L953 79H926" stroke="#397387" stroke-width="1.6" fill="none"/><circle cx="926" cy="79" r="3.6" stroke="#397387" stroke-width="1.7" fill="#11253a"/><path class="pulse" style="animation-delay:-5.300000000000001s" d="M1001 0V31L953 79H926" pathLength="1" fill="none" stroke="#61f7da" stroke-width="2.6" stroke-linecap="round"/><path d="M708 0V15L727 34H772" stroke="#305167" stroke-width="1.6" fill="none"/><circle cx="772" cy="34" r="3.6" stroke="#305167" stroke-width="1.7" fill="#11253a"/><path d="M1040 214H963L925 176H893" stroke="#305167" stroke-width="1.6" fill="none"/><circle cx="893" cy="176" r="3.6" stroke="#305167" stroke-width="1.7" fill="#11253a"/>
+<g transform="translate(-6 0)">
+<path fill="url(#jade)" d="M651 189L743 56H777L816 189H779L754 97L692 189Z"/>
+<path fill="url(#ice)" d="M790 56H935L913 86H871L846 189H810L835 86H799Z"/>
+<path fill="#102638" d="M799 130L816 189H806L793 145Z"/>
+<path fill="url(#jade)" d="M709 167L725 144H793L800 167Z"/>
+<path d="M610 189H678L700 155H749" stroke="#102638" stroke-width="8" fill="none"/>
+<path d="M610 189H678L700 155H749" stroke="#7cf9dd" stroke-width="2.6" fill="none"/>
+<circle cx="610" cy="189" r="4" fill="#62efd1"/>
+<circle cx="749" cy="155" r="8" fill="#102638"/><circle cx="749" cy="155" r="4" fill="#78f8dc"/>
+<path d="M854 71H939L967 43H1000" stroke="#12283b" stroke-width="8" fill="none"/>
+<path d="M854 71H939L967 43H1000" stroke="#bce2ef" stroke-width="2.5" fill="none"/>
+<circle cx="854" cy="71" r="8" fill="#12283b"/><circle cx="854" cy="71" r="4" fill="#fff"/>
+<circle cx="1000" cy="43" r="4" fill="#ff927f"/>
+</g></g></g></svg>

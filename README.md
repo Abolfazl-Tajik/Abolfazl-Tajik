@@ -1,6 +1,4 @@
-<picture><img width="100%" src="./campus.svg" alt="Abolfazl Tajik · Algorithms and backend development · Amirkabir University of Technology"></picture>
-
-<sub>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></sub>
+<picture><img width="100%" src="./at.svg" alt="Abolfazl Tajik · Algorithms and backend development · Amirkabir University of Technology"></picture>
 
 Hi, I’m Abolfazl. I’m interested in **algorithms and backend development**. I like comparing different ways to solve the same problem and testing how an API behaves when a request fails or gets repeated.
 
